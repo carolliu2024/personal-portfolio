@@ -17,7 +17,7 @@ const config: Config = {
       fontFamily: {
         'questrial': ['Questrial', 'sans-serif']
       }
-
+      
     },
   },
   plugins: [],

@@ -1,33 +1,51 @@
-import Image from "next/image";
-import Link from 'next/link';
+import NavBar from './NavBar/navbar';
+
+interface buttonProps {
+  url: string;
+  label: string;
+}
+
+const SocialButton: React.FC<buttonProps> = ({ url, label }) => {
+  return (
+      // Open link in new window/tab
+      <a href={url} target="_blank">
+          <button type="button">
+              {label}
+          </button>
+      </a>
+  );
+};
 
 export default function Home() {
-  const navLinks = [
-    { path: '/projects', label: 'Projects' },
-    { path: '/skills', label: 'Skills' },
-    { path: '/about', label: 'About Me' },
-    { path: '/contact', label: 'Contact' }
-  ];
-
+  
   return (
     <main className="font-questrial">
 
-      <div className="nav-bar">
-        <div className = "nav-buttons">
-          
-          {navLinks.map((link, index) => (
-            <Link key={index} href={link.path}>
-              <button>{link.label}</button>
-            </Link>
-          ))}
+      <NavBar/>
+
+      <div className = "home-box">
+        <h1 id='open-text'>
+          Hi there! I'm Carol. Welcome to my portfolio!
+        </h1>
+
+        <img id = "headshot" src="/images/headshot.jpg" alt="Picture of Carol"></img>
+
+        <p>
+          I'm a 4th year student at Northwestern University, pursuing a B.S. in Applied Mathematics 
+          (Data Science concentration) and M.S. in Computer Science.
+        </p>
+
+        <div id='socials'>
+            <SocialButton 
+                url="https://github.com/carolliu2024"
+                label="GitHub"
+            />
+            <SocialButton 
+                url="https://www.linkedin.com/in/carol-liu-073475179/"
+                label="LinkedIn"
+            />
         </div>
       </div>
-      <p>
-        Get started by editing ur mum. Welcome!
-      </p>
-      
-
-      
 
     </main>
   );

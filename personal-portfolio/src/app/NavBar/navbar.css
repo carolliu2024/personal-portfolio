@@ -1,0 +1,29 @@
+/* Styles for the navigation bar */
+.nav-bar {
+    top: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center; 
+    padding: 1vh; 
+    background-color: #303840;
+    justify-content: center;
+  }
+  
+  /* Styles for the navigation bar buttons */
+  .nav-buttons button {
+    background-color: transparent; 
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 1vh;
+    margin: 1.25vh;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 18px;
+  }
+  
+  .nav-buttons button:hover {
+    background-color: #85daff;
+  }
