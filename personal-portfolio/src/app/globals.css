@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Styles for the navigation bar */
+.nav-bar {
+  top: 0;
+  left: 0;
+  width: 100%;
+  position: fixed;
+  display: flex;
+  align-items: center; 
+  justify-content: space-between; 
+  padding: 1vh; 
+  background-color: #303840;
+  justify-content: center;
+}
+
+/* Styles for the navigation bar buttons */
+.nav-buttons button {
+  background-color: transparent; 
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 1vh;
+  margin: 1.25vh;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-buttons button:hover {
+  background-color: #85daff;
+}
