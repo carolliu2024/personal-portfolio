@@ -35,7 +35,7 @@ main {
 }
 
 p {
-  padding: 5%;
+  margin: 2%;
   font-size: 1.5em;
 }
 
@@ -58,23 +58,31 @@ p {
   text-align: center;
 }
 
-#open-text { /* Only apply to h1 tag */
+#open-text { /* Only apply to animated element */
+  /* position: absolute; */
+  top: 1vh;
+  /* margin-bottom: 1em; */
   font-size: 2em;
   border-right: .1em solid grey;
   overflow: hidden; /* Don't reveal text until animation */
   white-space: nowrap;
   letter-spacing: 0.05em; /* Adjust as needed */
   animation: 
-    blink-cursor 0.75s infinite,
-    fly-and-scroll 2s ease-out,
-    fade-in 2s ease-out;
+    blink-cursor 1s infinite,
+    fly-and-scroll 3s ease-out,
+    fade-in 3s ease-out;
 }
 
 #headshot {
-  padding: 1em;
+  /* position: absolute; */
+  top: 1vh;
   border-radius: 20%;
   height: 40%;
   animation: fade-in 2s ease-out;
+  border-style: solid;
+  border-color: rgb(var(--foreground-rgb));
+  border-width: 5px;
+  /* margin: 1em; */
 }
 
 #socials {

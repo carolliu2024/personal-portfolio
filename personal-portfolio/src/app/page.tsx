@@ -1,5 +1,7 @@
 import NavBar from './NavBar/navbar';
+import DarkMode from './DarkMode/darkmode';
 
+// SocialButton is only used in the Home page, so it is defined here
 interface buttonProps {
   url: string;
   label: string;
@@ -17,11 +19,11 @@ const SocialButton: React.FC<buttonProps> = ({ url, label }) => {
 };
 
 export default function Home() {
-  
   return (
     <main className="font-questrial">
 
       <NavBar/>
+      <DarkMode/>
 
       <div className = "home-box">
         <h1 id='open-text'>
