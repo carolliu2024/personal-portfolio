@@ -1,4 +1,5 @@
 import NavBar from "../components/NavBar/navbar"
+import DarkMode from "../components/DarkMode/darkmode";
 import InfoBox from "../components/InfoBox/infobox";
 import './projects.css'
 
@@ -25,6 +26,7 @@ export default function Projects() {
     return (
       <main className="font-questrial">
         <NavBar/>
+        <DarkMode/>
 
         <div className="below-navbar">
           <h1> Projects </h1>
