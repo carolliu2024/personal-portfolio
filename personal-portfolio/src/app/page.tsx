@@ -1,5 +1,5 @@
-import NavBar from './NavBar/navbar';
-import DarkMode from './DarkMode/darkmode';
+import NavBar from './components/NavBar/navbar';
+import DarkMode from './components/DarkMode/darkmode';
 
 // SocialButton is only used in the Home page, so it is defined here
 interface buttonProps {

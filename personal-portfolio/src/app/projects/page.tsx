@@ -1,5 +1,5 @@
-import NavBar from "../NavBar/navbar"
-import InfoBox from "../InfoBox/infobox";
+import NavBar from "../components/NavBar/navbar"
+import InfoBox from "../components/InfoBox/infobox";
 import './projects.css'
 
 export default function Projects() {
@@ -35,12 +35,7 @@ export default function Projects() {
             ))}
           </div>
           
-
-          {/* <InfoBox title = "abc" text="123" pathToPic="\images\stroke_predictor.png"/> */}
-          {/* <InfoBox/> */}
         </div>
-
-        
 
       </main>
     );
