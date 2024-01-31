@@ -1,9 +1,8 @@
-import NavBar from "../components/NavBar/navbar"
-import DarkMode from "../components/DarkMode/darkmode";
 import InfoBox from "../components/InfoBox/infobox";
 import './projects.css'
 
 export default function Projects() {
+  // Might consider putting these into a database, but there's only 4 for now so I'll hold these in a constant
     const projects = [
       { title: 'TripWise', 
         text: 'Fullstack web app for a startup to streamline trip planning processes. Optimizes group availability, budget, and preferences.', 
@@ -24,9 +23,7 @@ export default function Projects() {
     ];
   
     return (
-      <main className="font-questrial">
-        <NavBar/>
-        <DarkMode/>
+      <main>
 
         <div className="below-navbar">
           <h1> Projects </h1>
