@@ -3,7 +3,6 @@ import "./globals.css";
 import NavBar from "./components/NavBar/navbar";
 import { ModeProvider } from "./components/DarkMode/darkcontext";
 import DarkMode from './components/DarkMode/darkmode';
-import { createContext, useContext, useState } from 'react';
 
 export const metadata: Metadata = {
   title: "Carol Liu | SWE + Data Science",
