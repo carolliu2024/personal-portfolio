@@ -3,6 +3,10 @@ import "./globals.css";
 import NavBar from "./components/NavBar/navbar";
 import { ModeProvider } from "./components/DarkMode/darkcontext";
 import DarkMode from './components/DarkMode/darkmode';
+import { useMode } from "./components/DarkMode/darkcontext";
+// import DarkScreen from "./components/DarkMode/darkComponents";
+// import { DarkScreen } from "./components/DarkMode/darkComponents";
+import { DarkElement } from "./components/DarkMode/darkComponents";
 
 export const metadata: Metadata = {
   title: "Carol Liu | SWE + Data Science",
@@ -13,20 +17,24 @@ export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
-}>) {
+}>) { 
+  // const { toggleMode , colors, img} = useMode();
+
   return (
     <html lang="en">
-      <body className="font-questrial">
+      <ModeProvider>
+        <DarkElement tag = "body" className = "font-questrial">
+          
+            <DarkMode/>
 
-        <ModeProvider>
-          <DarkMode/>
+            <NavBar/>
+            {/* <ModeProvider> */}
+            {children}
+            {/* </ModeProvider> */}
 
-          <NavBar/>
-          {children}
-        </ModeProvider>
-        
-        
-        </body>
+        </DarkElement>
+      </ModeProvider>
+      
     </html>
   );
 }

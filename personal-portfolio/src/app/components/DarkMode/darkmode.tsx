@@ -16,15 +16,9 @@ export default function DarkMode(){
     //     setDark(!dark);
     // };
 
-    // Switch between moon and sun images depending on dark=true/false
-    // I keep these variables in here because no other element needs these images
-    // var imgToUse = "/images/moon.png";
-    // if (!mode){
-    //     imgToUse = "/images/sun.png";
-    // }
     
     return (
-        <button id="darkmode" onClick={toggleMode} style={{backgroundColor: colors.div}}>
+        <button id="darkmode" onClick={toggleMode} style={{backgroundColor: colors.div, borderColor: colors.text}}>
             <img src = {img} alt="Switch between dark and light mode"></img>
         </button>
     )

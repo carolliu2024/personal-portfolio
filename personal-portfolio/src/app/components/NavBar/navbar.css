@@ -9,14 +9,14 @@
   padding: 1vh; 
   background-color: #303840;
   justify-content: center;
+  color: white;
   z-index: 1;
 }
   
 /* Styles for the navigation bar buttons */
 .nav-buttons button {
   background-color: transparent; 
-  color: #ffffff;
-  border: none;
+  border: solid;
   border-radius: 4px;
   padding: 1vh;
   margin: 1.25vh;

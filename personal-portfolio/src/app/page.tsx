@@ -1,4 +1,7 @@
 // HOME PAGE
+// import { useMode } from "./components/DarkMode/darkcontext";
+// import { DarkDiv } from "./components/DarkMode/darkComponents";
+import { DarkElement } from "./components/DarkMode/darkComponents";
 
 // SocialButton is only used in the Home page, so it is defined here
 interface buttonProps {
@@ -9,20 +12,22 @@ interface buttonProps {
 const SocialButton: React.FC<buttonProps> = ({ url, label }) => {
   return (
       // Open link in new window/tab
-      <a href={url} target="_blank">
-          <button type="button">
-              {label}
-          </button>
-      </a>
+      <DarkElement tag="a" href = {url} target = "_blank">
+        {label}
+      </DarkElement>
+      // <a href={url} target="_blank">
+        // {label}
+      // </a>
   );
 };
 
 export default function Home() {
+  // const { colors } = useMode();
   return (
     // className="font-questrial"
     <main> 
-
-      <div className = "home-box">
+      {/* style = {{backgroundColor: colors.div}} */}
+      <div className = "home-box" >
         <h1 id='open-text'>
           Hi there! I'm Carol. Welcome to my portfolio!
         </h1>
@@ -35,7 +40,7 @@ export default function Home() {
         </p>
 
         <div id='socials'>
-            <SocialButton 
+            <SocialButton
                 url="https://github.com/carolliu2024"
                 label="GitHub"
             />
@@ -44,6 +49,7 @@ export default function Home() {
                 label="LinkedIn"
             />
         </div>
+
       </div>
 
     </main>
