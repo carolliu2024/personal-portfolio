@@ -1,6 +1,4 @@
 // HOME PAGE
-// import { useMode } from "./components/DarkMode/darkcontext";
-// import { DarkDiv } from "./components/DarkMode/darkComponents";
 import { DarkElement } from "./components/DarkMode/darkComponents";
 
 // SocialButton is only used in the Home page, so it is defined here

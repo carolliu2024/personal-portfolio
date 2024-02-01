@@ -24,25 +24,3 @@ export const DarkElement = <T extends React.ElementType>({ tag, children, ...pro
   
     return React.createElement(tag, { style, ...props }, children);
 };
-
-// export const DarkScreen: React.FC<DarkScreenProps> = ({ children , className}) => {
-//     // Add state for user preference: dark mode, or not dark mode
-//     const { colors} = useMode();
-
-//     return (
-//         <body style={{backgroundColor: colors.body, color:colors.text}} className={className}>
-//             {children}
-//         </body>
-//     )
-// }
-
-// export const DarkDiv: React.FC<DarkScreenProps> = ({ children , className, id}) => {
-//     // Add state for user preference: dark mode, or not dark mode
-//     const { colors} = useMode();
-
-//     return (
-//         <div style={{backgroundColor: colors.div, color:colors.text}} className={className} id={id}>
-//             {children}
-//         </div>
-//     )
-// }

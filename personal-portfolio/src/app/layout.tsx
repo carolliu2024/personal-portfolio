@@ -3,9 +3,6 @@ import "./globals.css";
 import NavBar from "./components/NavBar/navbar";
 import { ModeProvider } from "./components/DarkMode/darkcontext";
 import DarkMode from './components/DarkMode/darkmode';
-import { useMode } from "./components/DarkMode/darkcontext";
-// import DarkScreen from "./components/DarkMode/darkComponents";
-// import { DarkScreen } from "./components/DarkMode/darkComponents";
 import { DarkElement } from "./components/DarkMode/darkComponents";
 
 export const metadata: Metadata = {
@@ -18,7 +15,6 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) { 
-  // const { toggleMode , colors, img} = useMode();
 
   return (
     <html lang="en">
@@ -26,11 +22,8 @@ export default function RootLayout({
         <DarkElement tag = "body" className = "font-questrial">
           
             <DarkMode/>
-
             <NavBar/>
-            {/* <ModeProvider> */}
             {children}
-            {/* </ModeProvider> */}
 
         </DarkElement>
       </ModeProvider>
