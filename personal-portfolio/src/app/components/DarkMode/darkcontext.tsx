@@ -35,7 +35,7 @@ interface ModeProviderProps {
 
 export const ModeProvider: React.FC<ModeProviderProps> = ({ children }) => {
   const darkColors:ColorScheme = {div: "#303840", body: "#051329", text: "#f2f2f2"}; // navbar/div background, body background, text/border color
-  const lightColors:ColorScheme = {div: "#d7d9db", body: "#f2f2f2", text: "#051329"};
+  const lightColors:ColorScheme = {div: "#d7d9db", body: "#f2f2f2", text: "#303840"};
 
   const [mode, setMode] = useState<Dark>(true);
   const [colors, setColors] = useState<ColorScheme>(darkColors);
