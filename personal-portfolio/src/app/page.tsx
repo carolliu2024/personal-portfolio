@@ -13,9 +13,6 @@ const SocialButton: React.FC<buttonProps> = ({ url, label }) => {
       <DarkElement tag="a" href = {url} target = "_blank">
         {label}
       </DarkElement>
-      // <a href={url} target="_blank">
-        // {label}
-      // </a>
   );
 };
 

@@ -16,7 +16,7 @@ export const DarkElement = <T extends React.ElementType>({ tag, children, ...pro
     let color = colors.text;
     if (tag == "div") {
         backgroundColor = colors.div;
-    } else if (tag == "a") {
+    } else if ((tag == "a") || (tag=="button")) {
         backgroundColor = colors.text;
         color = colors.div;
     }

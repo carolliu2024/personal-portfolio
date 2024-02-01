@@ -1,0 +1,22 @@
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form button{
+    width: 5em;
+    border-radius: 2em;
+}
+
+textarea, input{
+    margin: 1em;
+    border-radius: 2em;
+    padding: 1em;
+    width: 50em;
+    height: 15em;
+    color: black;
+}
+
+input{
+    height: 3em;
+}

@@ -23,7 +23,10 @@ export default function RootLayout({
           
             <DarkMode/>
             <NavBar/>
-            {children}
+            {/* <div className="below-navbar"> */}
+              {children}
+            {/* </div> */}
+            
 
         </DarkElement>
       </ModeProvider>

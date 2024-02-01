@@ -7,12 +7,9 @@ export default function NavBar(){
     const navLinks = [
     { path: '/', label: 'Home' },
     { path: '/projects', label: 'Projects' },
-    { path: '/skills', label: 'Skills' },
-    { path: '/about', label: 'About Me' },
     { path: '/contact', label: 'Contact' }
     ];
-    
-    
+     
     return (
         
         <DarkElement tag = "div" className = "nav-bar">
@@ -22,8 +19,6 @@ export default function NavBar(){
                     <button>{link.label}</button>
                 </Link>
                 ))}
-
-
             </DarkElement>
         </DarkElement>
     )

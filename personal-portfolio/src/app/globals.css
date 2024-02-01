@@ -54,8 +54,8 @@ p {
 .below-navbar{
   position: absolute;
   top: 5vh;
-  /* height: 80%;
-  width: 90%; */
+  /* height: 80%; */
+  /* width: 90%;  */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -96,7 +96,7 @@ p {
   /* position: absolute; */
   top: 1vh;
   border-radius: 20%;
-  height: 40%;
+  height: 10em;
   animation: fade-in 2s ease-out;
   border-style: solid;
   border-color: rgb(var(--foreground-rgb));
@@ -119,6 +119,12 @@ p {
   padding-top: 0.5em;
   padding-bottom: 0.5em;
   border-radius: 2em;
+  font-weight: bold;
+  transition: transform 0.2s ease-in-out;
+}
+
+#socials a:hover{
+  transform: scale(1.1);
 }
 
 /* Animations */
