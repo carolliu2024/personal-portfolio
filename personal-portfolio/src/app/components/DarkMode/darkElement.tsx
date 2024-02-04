@@ -18,6 +18,7 @@ export const DarkElement = <T extends React.ElementType>({ tag, children, ...pro
     // Background color should be different depending on certain tags
     if (tag == "div") {
         backgroundColor = colors.div;
+        // console.log("BACKGROUND COLOR:",backgroundColor);
     } else if ((tag == "a") || (tag=="button")) {
         backgroundColor = colors.text;
         color = colors.div;

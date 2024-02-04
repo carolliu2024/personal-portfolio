@@ -2,6 +2,7 @@
 import './infobox.css';
 import { DarkElement } from '../DarkMode/darkElement';
 import { useState } from 'react';
+import { useMode } from '../DarkMode/darkcontext';
 
 interface boxProps {
     title: string;
@@ -12,23 +13,24 @@ interface boxProps {
 
 const InfoBox: React.FC<boxProps> = ({ title, text, pathToPic , technologies}) => {
     const [showDetails, setShowDetails] = useState(false);
+    const {colors} = useMode();
 
     const toggleDetails = () => {
         setShowDetails(!showDetails);
     };
 
+    //style = {{backgroundColor: colors.div, color: colors.text}}
     return (
-        <DarkElement tag = "div" className="infobox" style = {{height: showDetails ? '30em' : '20em'}}>
+        <DarkElement tag = "div" className="infobox" style = {{height: showDetails ? '30em' : '20em', backgroundColor: colors.div, color: colors.text}}>
             <div className="img-and-text">
-                <DarkElement tag = "div" className='half-box'>
-                    <h2>{title}</h2>
+                <div className='half-box'>
+                    <h2>
+                        {title}
+                    </h2>
                     <p>
                         {text}
                     </p>
-                </DarkElement>
-                {/* <div className='half-box'> */}
-                    
-                {/* </div> */}
+                </div>
                 
                 <img src = {pathToPic} alt = {title} style={{height: '14em'}}></img>
                 
