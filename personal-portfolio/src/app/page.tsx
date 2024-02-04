@@ -1,5 +1,5 @@
 // HOME PAGE
-import { DarkElement } from "./components/DarkMode/darkComponents";
+import { DarkElement } from "./components/DarkMode/darkElement";
 
 // SocialButton is only used in the Home page, so it is defined here
 interface buttonProps {

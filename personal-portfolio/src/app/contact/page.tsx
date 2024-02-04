@@ -1,5 +1,5 @@
 import './contact.css'
-import { DarkElement } from '../components/DarkMode/darkComponents';
+import { DarkElement } from '../components/DarkMode/darkElement';
 
 export default function contact() {
   

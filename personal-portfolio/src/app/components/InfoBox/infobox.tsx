@@ -1,6 +1,6 @@
 "use client"
 import './infobox.css';
-import { DarkElement } from '../DarkMode/darkComponents';
+import { DarkElement } from '../DarkMode/darkElement';
 import { useState } from 'react';
 
 interface boxProps {
@@ -18,19 +18,25 @@ const InfoBox: React.FC<boxProps> = ({ title, text, pathToPic , technologies}) =
     };
 
     return (
-        <DarkElement tag = "div" className="infobox" onClick={toggleDetails} style = {{height: showDetails ? '30em' : '20em'}}>
+        <DarkElement tag = "div" className="infobox" style = {{height: showDetails ? '30em' : '20em'}}>
             <div className="img-and-text">
-                <div className='half-box'>
+                <DarkElement tag = "div" className='half-box'>
                     <h2>{title}</h2>
                     <p>
                         {text}
                     </p>
-                </div>
+                </DarkElement>
+                {/* <div className='half-box'> */}
+                    
+                {/* </div> */}
                 
                 <img src = {pathToPic} alt = {title} style={{height: '14em'}}></img>
                 
             </div>
-            
+
+            <DarkElement tag="button" onClick={toggleDetails}>
+                Show/Hide Details
+            </DarkElement>
 
             {showDetails && (
                 <div className="details" style={{visibility: showDetails ? 'visible' : 'hidden'}}>

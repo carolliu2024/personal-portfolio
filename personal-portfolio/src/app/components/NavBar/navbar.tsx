@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import "./navbar.css";
-import { DarkElement } from '../DarkMode/darkComponents';
+import { DarkElement } from '../DarkMode/darkElement';
 
 export default function NavBar(){
 

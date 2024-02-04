@@ -3,7 +3,7 @@ import "./globals.css";
 import NavBar from "./components/NavBar/navbar";
 import { ModeProvider } from "./components/DarkMode/darkcontext";
 import DarkMode from './components/DarkMode/darkmode';
-import { DarkElement } from "./components/DarkMode/darkComponents";
+import { DarkElement } from "./components/DarkMode/darkElement";
 
 export const metadata: Metadata = {
   title: "Carol Liu | SWE + Data Science",
